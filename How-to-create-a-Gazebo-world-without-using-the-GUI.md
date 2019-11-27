@@ -1,5 +1,3 @@
-# How to create a Gazebo world without using the GUI
-
 As explained [here](https://github.com/ARQ-CRISP/ARQ_common_packages), you can create Gazebo worlds with a GUI by following this [link](https://shadow-experimental.readthedocs.io/en/latest/user_guide/1_6_software_description.html#creating-a-new-world-scene). Now let's see how to create a Gazebo world without installing other repositories. </br>
 The **most** important part is having all the objects you want to add to your world to be in the folder that you have specified for **GAZEBO_MODEL_PATH** and **GAZEBO_WORKSPACE_PATH**. Once this is done, you can just edit the following template:
 ```xml
